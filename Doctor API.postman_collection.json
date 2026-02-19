@@ -1,0 +1,145 @@
+{
+	"info": {
+		"_postman_id": "e335f72b-c762-431b-a365-b74f73e48352",
+		"name": "Doctor API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "52392462",
+		"_collection_link": "https://yadav-rahul-suresh-chandra-6959034.postman.co/workspace/yadav-rahul-suresh-chandra's-Wo~114cc7ac-434c-4b01-81eb-ca7c89ac1e6e/collection/52392462-e335f72b-c762-431b-a365-b74f73e48352?action=share&source=collection_link&creator=52392462"
+	},
+	"item": [
+		{
+			"name": "Get request",
+			"item": [
+				{
+					"name": "get doctors",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8082/doctors",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"doctors"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get doctors using id",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8082/doctors/1",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"doctors",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			],
+			"description": "It is @GetMapping(\"/{id}\")"
+		},
+		{
+			"name": "Add request",
+			"item": [
+				{
+					"name": "add doctors",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\":\"puneet\",\r\n    \"field\":\"peon\",\r\n    \"email\":\"puneet@gmail.com\",\r\n    \"salary\":32000\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:8082/doctors",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"doctors"
+							]
+						}
+					},
+					"response": []
+				}
+			],
+			"description": "It is PostMapping"
+		},
+		{
+			"name": "Delete request",
+			"item": [
+				{
+					"name": "delete doctor by using id",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8082/doctors/3",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"doctors",
+								"3"
+							]
+						}
+					},
+					"response": []
+				}
+			],
+			"description": "It is @DeleteMapping(\"/{id}\")"
+		},
+		{
+			"name": "PATCH request",
+			"item": [
+				{
+					"name": "Partial update request",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \r\n    \"field\":\"Engineer\"\r\n    \r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:8082/doctors/1",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"doctors",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}

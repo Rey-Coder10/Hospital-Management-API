@@ -1,0 +1,145 @@
+{
+	"info": {
+		"_postman_id": "184524e4-e3ba-4584-b531-60404368afbc",
+		"name": "Patients API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "52392462",
+		"_collection_link": "https://yadav-rahul-suresh-chandra-6959034.postman.co/workspace/yadav-rahul-suresh-chandra's-Wo~114cc7ac-434c-4b01-81eb-ca7c89ac1e6e/collection/52392462-184524e4-e3ba-4584-b531-60404368afbc?action=share&source=collection_link&creator=52392462"
+	},
+	"item": [
+		{
+			"name": "Get request",
+			"item": [
+				{
+					"name": "PATCH request",
+					"item": [
+						{
+							"name": "Partial update for patient",
+							"request": {
+								"method": "PATCH",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"disease\":\"Cough\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "localhost:8082/patients/1",
+									"host": [
+										"localhost"
+									],
+									"port": "8082",
+									"path": [
+										"patients",
+										"1"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Get details of patients present in the List",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8082/patients",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"patients"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get patients info by their id",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:8082/patients/1",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"patients",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			],
+			"description": "It is @GetMapping(\"/{id}\")"
+		},
+		{
+			"name": "Add request",
+			"item": [
+				{
+					"name": "POST patients",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\":\"Nidhi\",\r\n    \"age\":26,\r\n    \"disease\":\"Maleria\",\r\n    \"email\":\"Nidhi@gmail.com\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:8082/patients",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"patients"
+							]
+						}
+					},
+					"response": []
+				}
+			],
+			"description": "It is @PostMapping"
+		},
+		{
+			"name": "Delete request",
+			"item": [
+				{
+					"name": "delete patient by id",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "localhost:8082/patients/3",
+							"host": [
+								"localhost"
+							],
+							"port": "8082",
+							"path": [
+								"patients",
+								"3"
+							]
+						}
+					},
+					"response": []
+				}
+			],
+			"description": "It is @DeleteMapping(\"/{id}\")"
+		}
+	]
+}
