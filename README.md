@@ -146,7 +146,6 @@ Features:
 ## 🔒 Security Features
 
 - **DTO Pattern**: Sensitive data (email, salary) is not exposed in responses
-- **Data Validation**: Input validation on all endpoints
 - **Proper HTTP Status Codes**: Meaningful status codes for all operations
 
 ## 🧪 Testing
@@ -179,20 +178,14 @@ curl -X POST http://localhost:8082/patients \
 
 ## 👨‍💻 Author
 
-**Your Name**
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/YOUR_PROFILE)
+- GitHub: [Rey-Coder10](https://github.com/Rey-Coder10)
+- LinkedIn: [Yadav Rahul Suresh Chandra](https://www.linkedin.com/in/yadav-rahul-suresh-chandra/)
 
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
 
 ## 🙏 Acknowledgments
 
 - Spring Boot Documentation
 - Swagger/OpenAPI
 - Stack Overflow Community
+- tpointtech Articles
 
----
-
-⭐ If you found this project helpful, please give it a star!
